@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Яндекс Еда — работа курьером</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__badge">Яндекс</span>
+        <span class="brand__title">Еда</span>
+      </div>
+      <div class="topbar__actions">
+        <button class="btn btn--small">Москва</button>
+        <button class="btn btn--primary btn--small">Заполнить анкету</button>
+        <button class="menu-button" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__content">
+        <div class="hero__card">
+          <p class="hero__eyebrow">Яндекс Еда</p>
+          <h1>выбирайте, где и как доставлять</h1>
+          <p class="hero__income">доход до 250 000 ₽ в месяц</p>
+          <button class="btn btn--primary">стать курьером</button>
+        </div>
+        <div class="hero__media">
+          <div class="hero__circle">🚕</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="carousel">
+      <div class="container">
+        <div class="carousel__track">
+          <article class="tile tile--dark">
+            <h3>выбирайте район для доставки</h3>
+            <p>работайте в привычном районе города</p>
+            <button class="btn btn--light">подробнее</button>
+          </article>
+          <article class="tile tile--green">
+            <h3>заказы по пути</h3>
+            <p>совмещайте доставку и личные дела</p>
+            <button class="btn btn--light">подробнее</button>
+          </article>
+          <article class="tile tile--orange">
+            <h3>Яндекс Байк 2 в 1</h3>
+            <p>бесплатная аренда байка от сервиса</p>
+            <button class="btn btn--light">подробнее</button>
+          </article>
+        </div>
+        <div class="carousel__dots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator">
+      <div class="container">
+        <h2>калькулятор дохода</h2>
+        <div class="calculator__card">
+          <div class="calculator__row">
+            <span>выберите ваш город</span>
+            <button class="btn btn--small">Москва ▾</button>
+          </div>
+          <div class="calculator__toggles">
+            <button class="btn btn--chip is-active">автокурьер</button>
+            <button class="btn btn--chip">велокурьер</button>
+            <button class="btn btn--chip">пеший</button>
+          </div>
+          <div class="calculator__slider">
+            <label>
+              часов в день
+              <input type="range" min="2" max="12" value="12" />
+            </label>
+            <label>
+              дней в месяц
+              <input type="range" min="10" max="30" value="20" />
+            </label>
+          </div>
+          <div class="calculator__bonus">
+            <div>
+              <p>бонус за друзей</p>
+              <span>пригласите друга и получите 10 000 ₽</span>
+            </div>
+            <div class="calculator__bonus-controls">
+              <button class="btn btn--circle">-</button>
+              <span>1</span>
+              <button class="btn btn--circle">+</button>
+            </div>
+          </div>
+          <div class="calculator__result">
+            <span>доход в месяц</span>
+            <strong>243 440 ₽</strong>
+          </div>
+          <button class="btn btn--primary btn--full">стать курьером</button>
+        </div>
+        <div class="calculator__factors">
+          <span>⚡ заказы в час</span>
+          <span>📦 количество заказов</span>
+          <span>🌧 погода</span>
+          <span>🚗 доплаты за центр</span>
+          <span>🏆 рейтинг</span>
+          <span>🧭 время смены</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="headline">
+      <div class="container">
+        <h2>станьте курьером</h2>
+      </div>
+    </section>
+
+    <section class="app">
+      <div class="container">
+        <h3>удобное приложение</h3>
+        <div class="app__card">
+          <div class="app__info">
+            <h4>быстрый старт</h4>
+            <p>получайте заказы, следите за маршрутом и временем доставки.</p>
+            <div class="app__qr">QR</div>
+          </div>
+          <div class="app__phone">📱</div>
+        </div>
+        <div class="app__controls">
+          <button class="btn btn--circle">‹</button>
+          <div class="carousel__dots">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <button class="btn btn--circle">›</button>
+        </div>
+        <button class="btn btn--primary">стать курьером</button>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="container">
+        <div class="gallery__grid">
+          <article>
+            <div class="gallery__image">🧥</div>
+            <h4>одежда для доставки</h4>
+            <p>фирменная форма и термосумка</p>
+          </article>
+          <article>
+            <div class="gallery__image">🚲</div>
+            <h4>комьюнити курьеров</h4>
+            <p>обмен опытом и поддержка в чате</p>
+          </article>
+        </div>
+        <div class="gallery__cta">
+          <h3>станьте курьером</h3>
+          <button class="btn btn--primary">стать курьером</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container">
+        <div class="benefits__grid">
+          <article>
+            <div class="benefits__icon">⚡</div>
+            <h4>быстрый старт</h4>
+            <p>выходите на смену уже сегодня</p>
+          </article>
+          <article>
+            <div class="benefits__icon">💳</div>
+            <h4>регулярные выплаты</h4>
+            <p>переводы на карту каждую неделю</p>
+          </article>
+          <article>
+            <div class="benefits__icon">📅</div>
+            <h4>гибкое расписание</h4>
+            <p>работайте в удобные часы</p>
+          </article>
+          <article>
+            <div class="benefits__icon">🛡️</div>
+            <h4>страхование</h4>
+            <p>дополнительная защита и бонусы</p>
+          </article>
+          <article>
+            <div class="benefits__icon">💬</div>
+            <h4>поддержка 24/7</h4>
+            <p>мы всегда на связи</p>
+          </article>
+          <article>
+            <div class="benefits__icon">🎁</div>
+            <h4>программа лояльности</h4>
+            <p>скидки и спецпредложения</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="license">
+      <div class="container">
+        <div class="license__card">
+          <div>
+            <h3>есть права?</h3>
+            <p>можно работать авто- или мотокурьером</p>
+          </div>
+          <button class="btn btn--primary">интересно</button>
+          <div class="license__car">🚗</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cities">
+      <div class="container">
+        <h2>этому городу нужен курьер</h2>
+        <div class="cities__tags">
+          <span class="tag">Москва</span>
+          <span class="tag">Санкт-Петербург</span>
+          <span class="tag">Воронеж</span>
+          <span class="tag">Нижний Новгород</span>
+          <span class="tag">Екатеринбург</span>
+          <span class="tag">Казань</span>
+          <span class="tag">Ростов-на-Дону</span>
+          <span class="tag">Уфа</span>
+          <span class="tag">Краснодар</span>
+          <span class="tag">Челябинск</span>
+          <span class="tag">Волгоград</span>
+          <span class="tag">Новосибирск</span>
+          <span class="tag">Самара</span>
+          <span class="tag">Омск</span>
+          <span class="tag">Уфа</span>
+          <span class="tag">Ещё города</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="learn">
+      <div class="container">
+        <h2>узнайте также</h2>
+        <div class="learn__grid">
+          <article>
+            <div class="learn__image">🧑‍💼</div>
+            <h4>принципы сотрудничества</h4>
+            <button class="btn btn--primary">подробнее</button>
+          </article>
+          <article>
+            <div class="learn__image">🧭</div>
+            <h4>дружелюбные рестораны</h4>
+            <button class="btn btn--primary">подробнее</button>
+          </article>
+          <article>
+            <div class="learn__image">🛡️</div>
+            <h4>правила безопасной доставки</h4>
+            <button class="btn btn--primary">подробнее</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <h2>остались вопросы?</h2>
+        <div class="faq__list">
+          <details>
+            <summary>можно ли совмещать с учёбой?</summary>
+            <p>да, выбирайте удобные смены в приложении.</p>
+          </details>
+          <details>
+            <summary>нужна ли форма для доставки?</summary>
+            <p>вы получите фирменную экипировку от сервиса.</p>
+          </details>
+          <details>
+            <summary>когда приходит выплата?</summary>
+            <p>переводы делаем каждую неделю.</p>
+          </details>
+        </div>
+        <a class="faq__link" href="#">показать ещё ↓</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__tags">
+        <span>партнёрская платформа</span>
+        <span>правила</span>
+        <span>карта</span>
+        <span>оферта</span>
+        <span>поддержка</span>
+      </div>
+      <p class="footer__note">
+        Яндекс Еда — сервис доставки из ресторанов и магазинов. Оставляя заявку, вы
+        соглашаетесь с условиями партнёрской оферты.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
