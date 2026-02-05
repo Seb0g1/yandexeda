@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Работа курьером в Яндекс Еде</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="logo">
+        <span class="logo__mark">Я</span>
+        <div>
+          <div class="logo__title">Яндекс Еда</div>
+          <div class="logo__subtitle">Партнёрская платформа</div>
+        </div>
+      </div>
+      <button class="btn btn--ghost">Войти</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__content">
+        <div class="hero__text">
+          <p class="hero__label">Москва</p>
+          <h1>Станьте курьером Яндекс Еды и зарабатывайте, когда удобно</h1>
+          <p class="hero__lead">
+            Гибкий график, выплаты каждую неделю и поддержка 24/7. Доставляйте пешком, на
+            велосипеде или самокате.
+          </p>
+          <div class="hero__cta">
+            <button class="btn btn--primary">Оставить заявку</button>
+            <button class="btn btn--outline">Узнать подробности</button>
+          </div>
+          <div class="hero__stats">
+            <div>
+              <p class="hero__stat">до 5 000 ₽</p>
+              <span>в день в пиковые часы</span>
+            </div>
+            <div>
+              <p class="hero__stat">от 4 часов</p>
+              <span>минимальная смена</span>
+            </div>
+            <div>
+              <p class="hero__stat">3000+</p>
+              <span>партнёрских ресторанов</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__card">
+          <div class="hero__card-badge">Начните сегодня</div>
+          <h2>Заявка курьера</h2>
+          <p>Заполните короткую форму и получите инструкции в течение часа.</p>
+          <form class="hero__form">
+            <label>
+              Имя
+              <input type="text" placeholder="Как к вам обращаться" />
+            </label>
+            <label>
+              Телефон
+              <input type="tel" placeholder="+7 (___) ___-__-__" />
+            </label>
+            <label>
+              Способ доставки
+              <select>
+                <option>Пешком</option>
+                <option>Велосипед</option>
+                <option>Самокат</option>
+                <option>Авто</option>
+              </select>
+            </label>
+            <button class="btn btn--primary" type="button">Отправить заявку</button>
+            <p class="hero__form-note">
+              Нажимая кнопку, вы соглашаетесь с условиями партнёрского оферты.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps">
+      <div class="container">
+        <h2>Как начать доставлять</h2>
+        <div class="steps__grid">
+          <div class="step">
+            <span class="step__num">1</span>
+            <h3>Оставьте заявку</h3>
+            <p>Заполните форму, мы свяжемся и расскажем о ближайшей точке выдачи.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">2</span>
+            <h3>Пройдите инструктаж</h3>
+            <p>Получите экипировку и доступ к приложению. Это займёт не больше 30 минут.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">3</span>
+            <h3>Выходите на смену</h3>
+            <p>Выбирайте удобное время и район. Поддержка поможет в любой ситуации.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefits__grid">
+        <div>
+          <h2>Почему курьеры выбирают нас</h2>
+          <p class="section-lead">
+            Мы ценим партнёрство: прозрачные условия, удобные маршруты и бонусы за
+            активность.
+          </p>
+          <ul class="benefits__list">
+            <li>Еженедельные выплаты без задержек.</li>
+            <li>Бонусы за высокий рейтинг и вечерние смены.</li>
+            <li>Бесплатная экипировка и сумка.</li>
+            <li>Круглосуточная поддержка в чате.</li>
+          </ul>
+        </div>
+        <div class="benefits__card">
+          <h3>Доход в Москве</h3>
+          <div class="benefits__rows">
+            <div>
+              <p>Средний доход в час</p>
+              <span>450–700 ₽</span>
+            </div>
+            <div>
+              <p>Бонус за дождь</p>
+              <span>+10%</span>
+            </div>
+            <div>
+              <p>Доплата за центр</p>
+              <span>+150 ₽</span>
+            </div>
+          </div>
+          <button class="btn btn--outline">Получить расчёт</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="city">
+      <div class="container city__grid">
+        <div class="city__card">
+          <h2>Работа курьером в Москве</h2>
+          <p>
+            Выбирайте районы с высоким спросом, получайте дополнительные коэффициенты и
+            планируйте маршруты заранее. Сервис подскажет выгодные зоны на карте.
+          </p>
+          <div class="city__chips">
+            <span>ЦАО</span>
+            <span>Сокол</span>
+            <span>Парк культуры</span>
+            <span>Бауманская</span>
+          </div>
+          <button class="btn btn--primary">Посмотреть карту зон</button>
+        </div>
+        <div class="city__info">
+          <h3>Требования</h3>
+          <ul>
+            <li>Возраст от 18 лет.</li>
+            <li>Смартфон на Android или iOS.</li>
+            <li>Умение ориентироваться в городе.</li>
+          </ul>
+          <h3>Мы предоставляем</h3>
+          <ul>
+            <li>Фирменную форму и термосумку.</li>
+            <li>Инструкции и обучение.</li>
+            <li>Компенсации за доставку в непогоду.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <h2>Частые вопросы</h2>
+        <div class="faq__list">
+          <details>
+            <summary>Сколько можно заработать в месяц?</summary>
+            <p>
+              Всё зависит от количества смен. В среднем партнёры в Москве получают
+              60–90 тысяч ₽ в месяц.
+            </p>
+          </details>
+          <details>
+            <summary>Как быстро можно выйти на смену?</summary>
+            <p>
+              После заявки мы пригласим на инструктаж, и уже в этот же день можно
+              доставлять.
+            </p>
+          </details>
+          <details>
+            <summary>Нужна ли медицинская книжка?</summary>
+            <p>Да, но мы подскажем, как быстро её оформить.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__content">
+        <div>
+          <h2>Готовы начать?</h2>
+          <p>Оставьте заявку и получите персонального координатора.</p>
+        </div>
+        <button class="btn btn--dark">Стать курьером</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div>
+        <div class="logo__title">Яндекс Еда</div>
+        <p>Платформа партнёрской доставки в Москве.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#">Условия</a>
+        <a href="#">Поддержка</a>
+        <a href="#">Партнёрам</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
